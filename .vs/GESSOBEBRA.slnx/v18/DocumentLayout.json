@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|c:\\users\\adjou-moumouni\\documents\\projet_vbnet\\gessobebra\\frmsobebra.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|solutionrelative:frmsobebra.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|c:\\users\\adjou-moumouni\\documents\\projet_vbnet\\gessobebra\\methodes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|solutionrelative:methodes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|c:\\users\\adjou-moumouni\\documents\\projet_vbnet\\gessobebra\\gessobebra.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|solutionrelative:gessobebra.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|c:\\users\\adjou-moumouni\\documents\\projet_vbnet\\gessobebra\\frmsobebra.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|solutionrelative:frmsobebra.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|c:\\users\\adjou-moumouni\\documents\\projet_vbnet\\gessobebra\\frmboissons.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|solutionrelative:frmboissons.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|c:\\users\\adjou-moumouni\\documents\\projet_vbnet\\gessobebra\\frmvendeur.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|solutionrelative:frmvendeur.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|c:\\users\\adjou-moumouni\\documents\\projet_vbnet\\gessobebra\\clsboisson.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|solutionrelative:clsboisson.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|c:\\users\\adjou-moumouni\\documents\\projet_vbnet\\gessobebra\\frmvendeur.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|solutionrelative:frmvendeur.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|c:\\users\\adjou-moumouni\\documents\\projet_vbnet\\gessobebra\\frmbienvenue.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|solutionrelative:frmbienvenue.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|c:\\users\\adjou-moumouni\\documents\\projet_vbnet\\gessobebra\\frmboissons.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{C9A4FF02-591A-406A-AF44-3C0455B258C9}|GESSOBEBRA.vbproj|solutionrelative:frmboissons.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GESSOBEBRA",
+              "DocumentMoniker": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\GESSOBEBRA.vbproj",
+              "RelativeDocumentMoniker": "GESSOBEBRA.vbproj",
+              "ToolTip": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\GESSOBEBRA.vbproj",
+              "RelativeToolTip": "GESSOBEBRA.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2026-05-10T03:13:30.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Frmvendeur.vb",
+              "DocumentMoniker": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\Frmvendeur.vb",
+              "RelativeDocumentMoniker": "Frmvendeur.vb",
+              "ToolTip": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\Frmvendeur.vb",
+              "RelativeToolTip": "Frmvendeur.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-10T02:20:21.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Methodes.vb",
+              "DocumentMoniker": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\Methodes.vb",
+              "RelativeDocumentMoniker": "Methodes.vb",
+              "ToolTip": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\Methodes.vb",
+              "RelativeToolTip": "Methodes.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-09T23:43:05.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmSOBEBRA.vb [Conception]",
+              "DocumentMoniker": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\FrmSOBEBRA.vb",
+              "RelativeDocumentMoniker": "FrmSOBEBRA.vb",
+              "ToolTip": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\FrmSOBEBRA.vb [Conception]",
+              "RelativeToolTip": "FrmSOBEBRA.vb [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-09T22:58:21.072Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmSOBEBRA.vb",
+              "DocumentMoniker": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\FrmSOBEBRA.vb",
+              "RelativeDocumentMoniker": "FrmSOBEBRA.vb",
+              "ToolTip": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\FrmSOBEBRA.vb",
+              "RelativeToolTip": "FrmSOBEBRA.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-09T23:21:36.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClsBoisson.vb",
+              "DocumentMoniker": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\ClsBoisson.vb",
+              "RelativeDocumentMoniker": "ClsBoisson.vb",
+              "ToolTip": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\ClsBoisson.vb",
+              "RelativeToolTip": "ClsBoisson.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-09T23:40:24.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmBoissons.vb",
+              "DocumentMoniker": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\FrmBoissons.vb",
+              "RelativeDocumentMoniker": "FrmBoissons.vb",
+              "ToolTip": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\FrmBoissons.vb",
+              "RelativeToolTip": "FrmBoissons.vb",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowFoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-10T01:28:16.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Frmvendeur.vb [Conception]",
+              "DocumentMoniker": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\Frmvendeur.vb",
+              "RelativeDocumentMoniker": "Frmvendeur.vb",
+              "ToolTip": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\Frmvendeur.vb [Conception]",
+              "RelativeToolTip": "Frmvendeur.vb [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-10T01:42:18.415Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmBoissons.vb [Conception]",
+              "DocumentMoniker": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\FrmBoissons.vb",
+              "RelativeDocumentMoniker": "FrmBoissons.vb",
+              "ToolTip": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\FrmBoissons.vb [Conception]",
+              "RelativeToolTip": "FrmBoissons.vb [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-09T23:47:20.516Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmBienvenue.vb [Conception]",
+              "DocumentMoniker": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\FrmBienvenue.vb",
+              "RelativeDocumentMoniker": "FrmBienvenue.vb",
+              "ToolTip": "C:\\Users\\ADJOU-MOUMOUNI\\Documents\\Projet_VBNet\\GESSOBEBRA\\FrmBienvenue.vb [Conception]",
+              "RelativeToolTip": "FrmBienvenue.vb [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-09T23:29:05.682Z",
+              "EditorCaption": " [Conception]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
